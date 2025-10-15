@@ -7,9 +7,10 @@ This project allows users to have human-like conversations with an AI assistant 
 
 ## 📸 Demo
 
-![Chat Bot Demo](https://drive.google.com/file/d/1PrRMe_qKJ_-EHs9632Y2bzXHuMZ6NVnY/view?usp=sharing)
+You can see the bot in action here:  
+[Screen Recording](https://drive.google.com/file/d/1PrRMe_qKJ_-EHs9632Y2bzXHuMZ6NVnY/view?usp=sharing)  
 
-*(Add a screenshot or GIF of your chat bot in action)*
+*(This is a video hosted on Google Drive showing the bot’s interaction.)*
 
 ---
 
@@ -46,4 +47,76 @@ It leverages APIs like **OpenAI GPT**, integrates with **Flask** or **Express**,
 ---
 
 ## 📁 Project Structure
+ai-chat-bot/
+│
+├── app.py / index.js # Main application file
+├── requirements.txt / package.json
+├── config/ # Configuration and environment settings
+├── models/ # AI or NLP-related model logic
+├── routes/ # API route handlers
+├── static/ # Static assets (CSS, JS, Images)
+├── templates/ # HTML files if using Flask
+├── utils/ # Helper scripts and functions
+├── .env.example # Example environment variables
+├── .gitignore
+└── README.md
+
+
+---
+
+## ⚙️ Installation & Setup
+
+### 1️⃣ Clone the repository
+```bash
+git clone https://github.com/your-username/ai-chat-bot.git
+cd ai-chat-bot
+
+2️⃣ Install dependencies
+
+For Python (Flask):
+
+pip install -r requirements.txt
+
+
+For Node.js (Express):
+
+npm install
+
+3️⃣ Configure environment variables
+
+Create a .env file in the root directory:
+
+OPENAI_API_KEY=your_openai_api_key_here
+BOT_NAME=AI Chat Bot
+
+4️⃣ Run the app
+
+For Flask:
+
+python app.py
+
+
+For Node.js:
+
+npm start
+
+💬 Usage
+
+After starting the server, open your browser at:
+
+http://localhost:5000
+
+
+or access via command line (if CLI version).
+
+Example conversation:
+
+User: Hello, who are you?
+Bot: Hi there! I’m your AI Chat Bot 🤖 — how can I help you today?
+
+🔗 API Endpoints
+Method	Endpoint	Description
+POST	/chat	Send a message to the bot
+GET	/health	Check if the server is running
+POST	/reset	Reset chat memory
 
